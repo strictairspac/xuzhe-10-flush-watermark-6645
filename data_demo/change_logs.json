@@ -1,0 +1,165 @@
+{
+  "checksum_algo": "sha256",
+  "change_logs": [
+    {
+      "log_id": "L-2101",
+      "page": "P1",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P1-拓片《开成石经》第2稿",
+      "before_checksum": "sha256:37df7aebc868c78cca41a08d63636c866c1865af91d8911e3c04996c1bb07fb9",
+      "after_content": "P1-拓片《开成石经》第3稿",
+      "after_checksum": "sha256:08f2fd77d65a4d8e5af1ece34bac9ce0f41bf27ab129a4faec94d43e86c133ec"
+    },
+    {
+      "log_id": "L-2102",
+      "page": "P1",
+      "from_version": 3,
+      "to_version": 4,
+      "before_content": "P1-拓片《开成石经》第3稿",
+      "before_checksum": "sha256:08f2fd77d65a4d8e5af1ece34bac9ce0f41bf27ab129a4faec94d43e86c133ec",
+      "after_content": "P1-拓片《开成石经》第4稿",
+      "after_checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a"
+    },
+    {
+      "log_id": "L-2100",
+      "page": "P1",
+      "from_version": 1,
+      "to_version": 2,
+      "before_content": "P1-拓片《开成石经》第1稿",
+      "before_checksum": "sha256:1840a07ddfffe38840cbe7aa11d2c7f5bcd784feb7267533beded9bbd4d87d71",
+      "after_content": "P1-拓片《开成石经》第2稿",
+      "after_checksum": "sha256:37df7aebc868c78cca41a08d63636c866c1865af91d8911e3c04996c1bb07fb9"
+    },
+    {
+      "log_id": "L-2201",
+      "page": "P2",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P2-拓片《大秦景教碑》修2",
+      "before_checksum": "sha256:edf2ca215067bfa681a456540f428b6b0bce33c6e1d6914b9f9e0464c60d45e8",
+      "after_content": "P2-拓片《大秦景教碑》修3",
+      "after_checksum": "sha256:1e1800c259be4ef949ffb9423af04a068732ff6b013d8f39ebd60bfd8d78ecde"
+    },
+    {
+      "log_id": "L-2202",
+      "page": "P2",
+      "from_version": 3,
+      "to_version": 4,
+      "before_content": "P2-拓片《大秦景教碑》修3",
+      "before_checksum": "sha256:1e1800c259be4ef949ffb9423af04a068732ff6b013d8f39ebd60bfd8d78ecde",
+      "after_content": "P2-拓片《大秦景教碑》修4",
+      "after_checksum": "sha256:76fbba18e79472df6269ae554269d217a07a011ef7814aa7fcc05ce987de2dec"
+    },
+    {
+      "log_id": "L-2203",
+      "page": "P2",
+      "from_version": 4,
+      "to_version": 5,
+      "before_content": "P2-拓片《大秦景教碑》修4",
+      "before_checksum": "sha256:76fbba18e79472df6269ae554269d217a07a011ef7814aa7fcc05ce987de2dec",
+      "after_content": "P2-拓片《大秦景教碑》修5",
+      "after_checksum": "sha256:36090f25f7193732297cdc594791c68ff9cc53a07a5c5a331985dc765dfdd5ac"
+    },
+    {
+      "log_id": "L-2300",
+      "page": "P3",
+      "from_version": 1,
+      "to_version": 2,
+      "before_content": "P3-拓片《郎官石柱》v1",
+      "before_checksum": "sha256:e8cf0a45fc78c61462d64fbcccafb1efc382b984a7273647322de8caec152801",
+      "after_content": "P3-拓片《郎官石柱》v2",
+      "after_checksum": "sha256:2657a0056045b7a91ec40df1e5ee71698691006df301941170e9148d3a8376f2"
+    },
+    {
+      "log_id": "L-2301",
+      "page": "P3",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P3-拓片《郎官石柱》v2",
+      "before_checksum": "sha256:2657a0056045b7a91ec40df1e5ee71698691006df301941170e9148d3a8376f2",
+      "after_content": "P3-拓片《郎官石柱》v3",
+      "after_checksum": "sha256:a31a7fec3f5796a6ee6192075b76060d1ff484ea0ace1efeab532faad0bfcf5c"
+    },
+    {
+      "log_id": "L-2401",
+      "page": "P4",
+      "from_version": 1,
+      "to_version": 2,
+      "before_content": "P4-甲系初稿",
+      "before_checksum": "sha256:72fb25ae20b3adec5b8f9e84c66636b85a69d266d6c3727386136ecf592eae0e",
+      "after_content": "P4-甲系修订",
+      "after_checksum": "sha256:0449c12e7ed49ba4c47a5339ac2c2b3e8f04523d1f486f3d25369213310d0811"
+    },
+    {
+      "log_id": "L-2402",
+      "page": "P4",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P4-甲系修订",
+      "before_checksum": "sha256:0449c12e7ed49ba4c47a5339ac2c2b3e8f04523d1f486f3d25369213310d0811",
+      "after_content": "P4-甲系定稿",
+      "after_checksum": "sha256:42bf3743c3c0cc6b08bc6d61edc8befa8f2abecdd243d539b436acc48886b450"
+    },
+    {
+      "log_id": "L-2501",
+      "page": "P5",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P5-拓片《皇甫诞碑》誊录2",
+      "before_checksum": "sha256:672638ee4f1f7eed6c8ca54e2e5d9962566c30e333dd1335724be41d852b5ce1",
+      "after_content": "P5-拓片《皇甫诞碑》誊录3",
+      "after_checksum": "sha256:bdc1cd98dc79e82caa82a057d57ce09a17ce8112472b3d23c2fc1672af5c3193"
+    },
+    {
+      "log_id": "L-2701",
+      "page": "P7",
+      "from_version": 1,
+      "to_version": 2,
+      "before_content": "P7-拓片《不空和尚碑》校1",
+      "before_checksum": "sha256:99218fee1c967b4e02a7b6ccb252dfd70d20ffcc99848809ca9e994bcb90d6aa",
+      "after_content": "P7-拓片《不空和尚碑》校2",
+      "after_checksum": "sha256:65684b0d958bea863c78c6b435fefbe5a4500d24b9ab30175f725c70659ca6cc"
+    },
+    {
+      "log_id": "L-2702",
+      "page": "P7",
+      "from_version": 2,
+      "to_version": 3,
+      "before_content": "P7-拓片《不空和尚碑》校2",
+      "before_checksum": "sha256:65684b0d958bea863c78c6b435fefbe5a4500d24b9ab30175f725c70659ca6cc",
+      "after_content": "P7-拓片《不空和尚碑》校3",
+      "after_checksum": "sha256:c6115cb1094f23287c8931fd18b6c8e8895485f4708ae179e5a5e9ad13bc044f"
+    },
+    {
+      "log_id": "L-2899",
+      "page": "P8",
+      "from_version": 1,
+      "to_version": 4,
+      "before_content": "P8-拓片《同州圣教序》版1",
+      "before_checksum": "sha256:583a509c3aaa7a75d5a79ee671fbe68d12008e31914135f6222d48bc9d3b69c3",
+      "after_content": "P8-拓片《同州圣教序》版4",
+      "after_checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d"
+    },
+    {
+      "log_id": "L-2803",
+      "page": "P8",
+      "from_version": 3,
+      "to_version": 4,
+      "before_content": "P8-拓片《同州圣教序》版3",
+      "before_checksum": "sha256:7ee288b7aa023ab3abec2428e0df07dd710064e1771516e57a6e203d73fec338",
+      "after_content": "P8-拓片《同州圣教序》版4",
+      "after_checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d"
+    },
+    {
+      "log_id": "L-BAD",
+      "page": "P1",
+      "from_version": 3,
+      "to_version": 4,
+      "before_content": "P1-拓片《开成石经》第3稿",
+      "before_checksum": "sha256:08f2fd77d65a4d8e5af1ece34bac9ce0f41bf27ab129a4faec94d43e86c133ec",
+      "after_content": "P1-拓片《开成石经》第4稿被人涂改",
+      "after_checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a"
+    }
+  ]
+}

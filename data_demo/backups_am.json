@@ -1,0 +1,35 @@
+{
+  "checksum_algo": "sha256",
+  "backups": [
+    {
+      "id": "BK-0830",
+      "taken_at": "08:30",
+      "pages": [
+        {
+          "page": "P1",
+          "version": 2,
+          "content": "P1-拓片《开成石经》第2稿",
+          "checksum": "sha256:37df7aebc868c78cca41a08d63636c866c1865af91d8911e3c04996c1bb07fb9"
+        },
+        {
+          "page": "P3",
+          "version": 2,
+          "content": "P3-拓片《郎官石柱》v2",
+          "checksum": "sha256:2657a0056045b7a91ec40df1e5ee71698691006df301941170e9148d3a8376f2"
+        },
+        {
+          "page": "P7",
+          "version": 2,
+          "content": "P7-拓片《不空和尚碑》校2【磁盘坏块：末尾乱码】",
+          "checksum": "sha256:65684b0d958bea863c78c6b435fefbe5a4500d24b9ab30175f725c70659ca6cc"
+        },
+        {
+          "page": "P8",
+          "version": 1,
+          "content": "P8-拓片《同州圣教序》版1",
+          "checksum": "sha256:583a509c3aaa7a75d5a79ee671fbe68d12008e31914135f6222d48bc9d3b69c3"
+        }
+      ]
+    }
+  ]
+}

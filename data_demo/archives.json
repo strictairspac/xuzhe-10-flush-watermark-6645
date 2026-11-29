@@ -1,0 +1,41 @@
+{
+  "checksum_algo": "sha256",
+  "archives": [
+    {
+      "id": "AR-乱序-末批",
+      "received_seq": 92,
+      "pages": [
+        {
+          "page": "P4",
+          "version": 2,
+          "content": "P4-甲系修订",
+          "checksum": "sha256:0449c12e7ed49ba4c47a5339ac2c2b3e8f04523d1f486f3d25369213310d0811"
+        },
+        {
+          "page": "P8",
+          "version": 3,
+          "content": "P8-拓片《同州圣教序》版3",
+          "checksum": "sha256:7ee288b7aa023ab3abec2428e0df07dd710064e1771516e57a6e203d73fec338"
+        }
+      ]
+    },
+    {
+      "id": "AR-乱序-首批",
+      "received_seq": 17,
+      "pages": [
+        {
+          "page": "P4",
+          "version": 2,
+          "content": "P4-乙系同名异文",
+          "checksum": "sha256:4168f76ca122fe08d6dbe82c263833f5941ac95253c927fbaace23256761153b"
+        },
+        {
+          "page": "P4",
+          "version": 1,
+          "content": "P4-甲系初稿",
+          "checksum": "sha256:72fb25ae20b3adec5b8f9e84c66636b85a69d266d6c3727386136ecf592eae0e"
+        }
+      ]
+    }
+  ]
+}

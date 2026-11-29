@@ -1,0 +1,23 @@
+{
+  "checksum_algo": "sha256",
+  "backups": [
+    {
+      "id": "BK-1630",
+      "taken_at": "16:30",
+      "pages": [
+        {
+          "page": "P2",
+          "version": 5,
+          "content": "P2-拓片《大秦景教碑》修5",
+          "checksum": "sha256:36090f25f7193732297cdc594791c68ff9cc53a07a5c5a331985dc765dfdd5ac"
+        },
+        {
+          "page": "P5",
+          "version": 2,
+          "content": "P5-拓片《皇甫诞碑》誊录2",
+          "checksum": "sha256:672638ee4f1f7eed6c8ca54e2e5d9962566c30e333dd1335724be41d852b5ce1"
+        }
+      ]
+    }
+  ]
+}

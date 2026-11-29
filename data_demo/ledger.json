@@ -1,0 +1,53 @@
+{
+  "checksum_algo": "sha256",
+  "ledger": [
+    {
+      "page": "P1",
+      "version": 4,
+      "checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a",
+      "note": "正向补写样例"
+    },
+    {
+      "page": "P2",
+      "version": 2,
+      "checksum": "sha256:edf2ca215067bfa681a456540f428b6b0bce33c6e1d6914b9f9e0464c60d45e8",
+      "note": "回退撤销样例"
+    },
+    {
+      "page": "P3",
+      "version": 5,
+      "checksum": "sha256:aefad7fc13580c2f3d13fe739e52236e85ae813dc34c282b864e1336fda62d1a",
+      "note": "缺段样例"
+    },
+    {
+      "page": "P4",
+      "version": 3,
+      "checksum": "sha256:42bf3743c3c0cc6b08bc6d61edc8befa8f2abecdd243d539b436acc48886b450",
+      "note": "同号冲突样例"
+    },
+    {
+      "page": "P5",
+      "version": 3,
+      "checksum": "sha256:b0599f645ae73487ed7345b0f6b39afd8a322138cc12f978c5d5e2b78d4a2168",
+      "note": "校验值不符样例"
+    },
+    {
+      "page": "P6",
+      "version": 1,
+      "checksum": "sha256:19cf8a188eb1b6d92164312e77bcfe23e622f800b0f14673303016288771e519",
+      "note": "无材料样例"
+    },
+    {
+      "page": "P7",
+      "version": 3,
+      "checksum": "sha256:c6115cb1094f23287c8931fd18b6c8e8895485f4708ae179e5a5e9ad13bc044f",
+      "note": "坏备份样例"
+    },
+    {
+      "page": "P8",
+      "version": 4,
+      "checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d",
+      "note": "跨版本日志样例"
+    }
+  ]
+}

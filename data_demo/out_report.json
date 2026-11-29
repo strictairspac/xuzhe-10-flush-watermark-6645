@@ -1,0 +1,222 @@
+{
+  "complete": false,
+  "summary": {
+    "total_pages": 8,
+    "restored": 5,
+    "failed": 3
+  },
+  "unlisted_pages_with_material": [],
+  "input_issues": [
+    "/workspace/data_demo/backups_am.json#backup:BK-0830: 页 P7 版本 2 自校验失败（记录 65684b0d958bea863c78c6b435fefbe5a4500d24b9ab30175f725c70659ca6cc，实算 6033a114114ff7b28e789ca3575de9dc3ae112e3370dc343af6de4f1d1ff3446），该快照作废",
+    "/workspace/data_demo/change_logs.json#change_logs: 日志 L-BAD（页 P1 3->4）前后内容自校验失败，该日志作废"
+  ],
+  "pages": [
+    {
+      "page": "P1",
+      "ok": true,
+      "target_version": 4,
+      "ledger_checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a",
+      "restored_chain": [
+        {
+          "version": 2,
+          "checksum": "sha256:37df7aebc868c78cca41a08d63636c866c1865af91d8911e3c04996c1bb07fb9",
+          "content": "P1-拓片《开成石经》第2稿",
+          "source": "backup:BK-0830、log:L-2100#after、log:L-2101#before"
+        },
+        {
+          "version": 3,
+          "checksum": "sha256:08f2fd77d65a4d8e5af1ece34bac9ce0f41bf27ab129a4faec94d43e86c133ec",
+          "content": "P1-拓片《开成石经》第3稿",
+          "source": "log:L-2101 正推"
+        },
+        {
+          "version": 4,
+          "checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a",
+          "content": "P1-拓片《开成石经》第4稿",
+          "source": "log:L-2102 正推"
+        }
+      ],
+      "final_content": "P1-拓片《开成石经》第4稿",
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:b684f95aec6a214ae46a08645cc64d84cc03f56dcff098fd70b19c1c22d1398a",
+          "matches_ledger": true,
+          "path_length": 3
+        }
+      ]
+    },
+    {
+      "page": "P2",
+      "ok": true,
+      "target_version": 2,
+      "ledger_checksum": "sha256:edf2ca215067bfa681a456540f428b6b0bce33c6e1d6914b9f9e0464c60d45e8",
+      "restored_chain": [
+        {
+          "version": 5,
+          "checksum": "sha256:36090f25f7193732297cdc594791c68ff9cc53a07a5c5a331985dc765dfdd5ac",
+          "content": "P2-拓片《大秦景教碑》修5",
+          "source": "backup:BK-1630、log:L-2203#after"
+        },
+        {
+          "version": 4,
+          "checksum": "sha256:76fbba18e79472df6269ae554269d217a07a011ef7814aa7fcc05ce987de2dec",
+          "content": "P2-拓片《大秦景教碑》修4",
+          "source": "log:L-2203 回退"
+        },
+        {
+          "version": 3,
+          "checksum": "sha256:1e1800c259be4ef949ffb9423af04a068732ff6b013d8f39ebd60bfd8d78ecde",
+          "content": "P2-拓片《大秦景教碑》修3",
+          "source": "log:L-2202 回退"
+        },
+        {
+          "version": 2,
+          "checksum": "sha256:edf2ca215067bfa681a456540f428b6b0bce33c6e1d6914b9f9e0464c60d45e8",
+          "content": "P2-拓片《大秦景教碑》修2",
+          "source": "log:L-2201 回退"
+        }
+      ],
+      "final_content": "P2-拓片《大秦景教碑》修2",
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:edf2ca215067bfa681a456540f428b6b0bce33c6e1d6914b9f9e0464c60d45e8",
+          "matches_ledger": true,
+          "path_length": 4
+        }
+      ]
+    },
+    {
+      "page": "P3",
+      "ok": false,
+      "target_version": 5,
+      "ledger_checksum": "sha256:aefad7fc13580c2f3d13fe739e52236e85ae813dc34c282b864e1336fda62d1a",
+      "reason_code": "日志缺段无法衔接",
+      "reason": "日志缺段：证据链最远只到 v3，缺少 v3->v4 的相邻改页日志，无法补写到目标 v5"
+    },
+    {
+      "page": "P4",
+      "ok": true,
+      "target_version": 3,
+      "ledger_checksum": "sha256:42bf3743c3c0cc6b08bc6d61edc8befa8f2abecdd243d539b436acc48886b450",
+      "restored_chain": [
+        {
+          "version": 1,
+          "checksum": "sha256:72fb25ae20b3adec5b8f9e84c66636b85a69d266d6c3727386136ecf592eae0e",
+          "content": "P4-甲系初稿",
+          "source": "archive:AR-乱序-首批、log:L-2401#before"
+        },
+        {
+          "version": 2,
+          "checksum": "sha256:0449c12e7ed49ba4c47a5339ac2c2b3e8f04523d1f486f3d25369213310d0811",
+          "content": "P4-甲系修订",
+          "source": "log:L-2401 正推"
+        },
+        {
+          "version": 3,
+          "checksum": "sha256:42bf3743c3c0cc6b08bc6d61edc8befa8f2abecdd243d539b436acc48886b450",
+          "content": "P4-甲系定稿",
+          "source": "log:L-2402 正推"
+        }
+      ],
+      "final_content": "P4-甲系定稿",
+      "warnings": [
+        "版本 v2 存在 2 种互异内容断言：sha256:0449c12e7ed4… 出处[archive:AR-乱序-末批、log:L-2401#after、log:L-2402#before]；sha256:4168f76ca122… 出处[archive:AR-乱序-首批]"
+      ],
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:42bf3743c3c0cc6b08bc6d61edc8befa8f2abecdd243d539b436acc48886b450",
+          "matches_ledger": true,
+          "path_length": 3
+        }
+      ]
+    },
+    {
+      "page": "P5",
+      "ok": false,
+      "target_version": 3,
+      "ledger_checksum": "sha256:b0599f645ae73487ed7345b0f6b39afd8a322138cc12f978c5d5e2b78d4a2168",
+      "reason_code": "目标版本内容与底册校验值不符",
+      "reason": "目标版本 v3 可达，但没有任何候选内容符合底册校验值 sha256:b0599f645ae73487ed7345b0f6b39afd8a322138cc12f978c5d5e2b78d4a2168；可达候选：sha256:bdc1cd98dc79e82caa82a057d57ce09a17ce8112472b3d23c2fc1672af5c3193（链长 2，与底册不符）",
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:bdc1cd98dc79e82caa82a057d57ce09a17ce8112472b3d23c2fc1672af5c3193",
+          "matches_ledger": false,
+          "path_length": 2
+        }
+      ]
+    },
+    {
+      "page": "P6",
+      "ok": false,
+      "target_version": 1,
+      "ledger_checksum": "sha256:19cf8a188eb1b6d92164312e77bcfe23e622f800b0f14673303016288771e519",
+      "reason_code": "无可用锚点",
+      "reason": "该页没有任何通过自校验的备份、归档或日志端点，无从还原"
+    },
+    {
+      "page": "P7",
+      "ok": true,
+      "target_version": 3,
+      "ledger_checksum": "sha256:c6115cb1094f23287c8931fd18b6c8e8895485f4708ae179e5a5e9ad13bc044f",
+      "restored_chain": [
+        {
+          "version": 1,
+          "checksum": "sha256:99218fee1c967b4e02a7b6ccb252dfd70d20ffcc99848809ca9e994bcb90d6aa",
+          "content": "P7-拓片《不空和尚碑》校1",
+          "source": "log:L-2701#before"
+        },
+        {
+          "version": 2,
+          "checksum": "sha256:65684b0d958bea863c78c6b435fefbe5a4500d24b9ab30175f725c70659ca6cc",
+          "content": "P7-拓片《不空和尚碑》校2",
+          "source": "log:L-2701 正推"
+        },
+        {
+          "version": 3,
+          "checksum": "sha256:c6115cb1094f23287c8931fd18b6c8e8895485f4708ae179e5a5e9ad13bc044f",
+          "content": "P7-拓片《不空和尚碑》校3",
+          "source": "log:L-2702 正推"
+        }
+      ],
+      "final_content": "P7-拓片《不空和尚碑》校3",
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:c6115cb1094f23287c8931fd18b6c8e8895485f4708ae179e5a5e9ad13bc044f",
+          "matches_ledger": true,
+          "path_length": 3
+        }
+      ]
+    },
+    {
+      "page": "P8",
+      "ok": true,
+      "target_version": 4,
+      "ledger_checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d",
+      "restored_chain": [
+        {
+          "version": 3,
+          "checksum": "sha256:7ee288b7aa023ab3abec2428e0df07dd710064e1771516e57a6e203d73fec338",
+          "content": "P8-拓片《同州圣教序》版3",
+          "source": "archive:AR-乱序-末批、log:L-2803#before"
+        },
+        {
+          "version": 4,
+          "checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d",
+          "content": "P8-拓片《同州圣教序》版4",
+          "source": "log:L-2803 正推"
+        }
+      ],
+      "final_content": "P8-拓片《同州圣教序》版4",
+      "warnings": [
+        "日志 L-2899 跨版本（v1->v4），两端内容可作锚点，但中间版本缺段，不硬接"
+      ],
+      "reachable_candidates": [
+        {
+          "checksum": "sha256:86d82b4f8fb4c13625906164ff147ed01075b3ddf89e4a9c1a4e372794fe0f3d",
+          "matches_ledger": true,
+          "path_length": 2
+        }
+      ]
+    }
+  ]
+}
